@@ -61,10 +61,10 @@
 
 <header>
   <h1>Privacy Policy</h1>
-  <div class="meta">Pythia — Dream Interpretation, Tarot &amp; Horoscope · Effective: October 4, 2026 · Last updated: October 4, 2026</div>
+  <div class="meta">Pythia — Dream Interpretation, Tarot &amp; Horoscope · Effective: October 4, 2026 · Last updated: December 21, 2026</div>
 </header>
 
-<p>This Privacy Policy explains how <strong>Pythia</strong> ("we", "our", "us") collects, uses, stores, and shares information when you use the Pythia mobile application and any related services (collectively, the "Service"), including any features that integrate with TikTok. Pythia is operated by <strong>Berkay Berat Sönmez</strong>, an independent developer based in Türkiye.</p>
+<p>This Privacy Policy explains how <strong>Pythia</strong> ("we", "our", "us") collects, uses, stores, and shares information when you use the Pythia mobile application and any related services (collectively, the "Service"). The separate AI permission screen and the in-app Google ad privacy controls described below are introduced in version 1.7.7. Earlier versions may send content for a requested reading without a separate AI prompt. Pythia is operated by <strong>Berkay Berat Sönmez</strong>, an independent developer based in Türkiye.</p>
 
 <p>By using the Service, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the Service.</p>
 
@@ -72,7 +72,7 @@
 <ul>
   <li><strong>Operator:</strong> Berkay Berat Sönmez (independent developer)</li>
   <li><strong>App ID:</strong> com.ruyatabircisi.ai</li>
-  <li><strong>Email for privacy questions:</strong> <a href="mailto:berkayberatsonmez@gmail.com">berkayberatsonmez@gmail.com</a></li>
+  <li><strong>Email for privacy questions:</strong> <a href="mailto:contactruyatabiri@gmail.com">contactruyatabiri@gmail.com</a></li>
   <li><strong>Country of operation:</strong> Türkiye</li>
 </ul>
 
@@ -84,10 +84,12 @@
   <tbody>
     <tr><td>Birth profile (optional)</td><td>Date of birth, time of birth (optional), city of birth</td><td>Optional</td></tr>
     <tr><td>Sun sign / zodiac sign</td><td>Calculated automatically from your birth date or selected manually</td><td>Optional</td></tr>
-    <tr><td>Dream entries</td><td>Free-text descriptions of dreams you ask us to interpret</td><td>Required to use the dream feature</td></tr>
+    <tr><td>Dream entries</td><td>Free-text descriptions of dreams you ask us to interpret; sent for interpretation and stored only on your device</td><td>Required to use the dream feature</td></tr>
     <tr><td>Tarot questions</td><td>Optional question text you submit with a tarot draw</td><td>Optional</td></tr>
+    <tr><td>Name and date of birth for numerology</td><td>The name and birth date you enter for a numerology reading</td><td>Required to use the numerology feature</td></tr>
+    <tr><td>Intention (manifesto) text</td><td>The intention you write to be turned into a manifesto</td><td>Required to use the manifesto feature</td></tr>
     <tr><td>"Person on My Mind" details</td><td>A name or initial and the relationship type (e.g. partner, ex, friend) you enter for this tarot spread</td><td>Optional (name/initial); relationship type required for this feature</td></tr>
-    <tr><td>Coffee cup photos (Android only)</td><td>Photos of your Turkish coffee cup and saucer that you take or choose for a coffee reading. They are processed only to generate the reading and are not stored by Pythia — on our servers or on your device. Only the text result is saved on your device.</td><td>Required to use the coffee reading feature</td></tr>
+    <tr><td>Coffee cup photos</td><td>Photos of your Turkish coffee cup and saucer that you take or choose for a coffee reading. They are processed only to generate the reading and are not stored by Pythia — on our servers or on your device. Only the text result is saved on your device.</td><td>Required to use the coffee reading feature</td></tr>
     <tr><td>Ratings &amp; mood selections</td><td>Feedback on interpretations</td><td>Optional</td></tr>
   </tbody>
 </table>
@@ -97,15 +99,18 @@
   <thead><tr><th>Category</th><th>Examples</th><th>Purpose</th></tr></thead>
   <tbody>
     <tr><td>Anonymous account identifier</td><td>Firebase Anonymous Auth UID</td><td>To attach your data to your device without requiring email/password sign-up</td></tr>
-    <tr><td>Device &amp; technical data</td><td>Device model, OS version, app version, language, timezone, country (coarse), crash logs</td><td>App reliability, analytics, fraud prevention</td></tr>
-    <tr><td>Usage data</td><td>Screens viewed, features used, ad views, paywall interactions</td><td>Product analytics</td></tr>
+    <tr><td>Device &amp; technical data</td><td>Device model, OS version, app version, language, timezone, approximate location derived from your IP address (by Google Analytics for Firebase and Google AdMob; no GPS), crash logs and diagnostics (stack traces; collected by Firebase Crashlytics, containing no dream or personal content)</td><td>App reliability, analytics, fraud prevention</td></tr>
+    <tr><td>Usage data</td><td>Screens viewed, features used, ad views, paywall interactions, AI data permission status</td><td>Product analytics</td></tr>
     <tr><td>Subscription &amp; purchase status</td><td>Active entitlements, purchase history (via RevenueCat / Apple / Google)</td><td>To unlock PRO features and prevent abuse</td></tr>
-    <tr><td>Advertising identifiers</td><td>Google Advertising ID (Android) / IDFA (iOS) — only if you grant permission</td><td>Personalized ads, attribution measurement</td></tr>
+    <tr><td>Advertising identifiers</td><td>IDFA on iOS only if you allow tracking; Google Advertising ID on Android (you can reset or delete it in your device settings)</td><td>Ads and ad measurement</td></tr>
+    <tr><td>Server-side app records</td><td>Credit, subscription, ad reward and usage counters; the result of your latest dream analysis (a summary, not your dreams); a welcome text and daily draw based on your sign; a horoscope cache (7 days)</td><td>To run credits and features (stored in Firestore)</td></tr>
   </tbody>
 </table>
 
-<h3>2.3 Information from Third-Party Integrations</h3>
-<p>If you choose to connect your TikTok account or interact with content shared to TikTok via Pythia, we may receive limited information from TikTok solely as needed to publish content on your behalf. Specifically:</p>
+<h3>2.3 TikTok</h3>
+<p>The Pythia app has no TikTok sharing feature and does not ask you to connect a TikTok account. Separately, Pythia publishes its own promotional videos to Pythia's own TikTok account using TikTok's Content Posting API (directly or through a posting service); this uses only that account's data, not data of app users.</p>
+<p><strong>Older app versions:</strong> iOS 1.7.6 and earlier and Android 1.7.6 and earlier include the TikTok Business SDK (see section 5). It was removed in version 1.7.7; updating the app stops it.</p>
+<p>If a TikTok account owner authorizes a Pythia TikTok integration on our website, we receive only the following, solely to publish content to that account:</p>
 <ul>
   <li><strong>TikTok OAuth access token</strong> — to authorize content posting on your behalf</li>
   <li><strong>Open ID and basic profile</strong> (display name, avatar) — to confirm authentication</li>
@@ -118,18 +123,18 @@
   <li><strong>To provide the Service</strong> — generate AI interpretations of dreams, tarot draws, and horoscopes; deliver daily personalized content based on your sun sign.</li>
   <li><strong>To personalize your experience</strong> — show your sun sign, daily horoscope energy, and a one-time AI welcome message based on your birth profile.</li>
   <li><strong>To manage subscriptions</strong> — verify entitlements via RevenueCat; enforce quotas and free-tier limits.</li>
-  <li><strong>To deliver ads</strong> — show rewarded ads (Google AdMob) when you choose to earn credits, with daily caps.</li>
+  <li><strong>To deliver ads</strong> — show Google AdMob ads: rewarded ads when you choose to earn credits (with daily caps) and interstitial ads to users without a subscription. In version 1.7.7, the app requests ads only after confirming that you do not have Pythia Pro and checking that Google’s User Messaging Platform (UMP) allows a request. In the EEA, the UK and Switzerland, UMP displays a consent message when a choice is needed. Declining personalized ads does not necessarily stop all ads. Where that message applies, you can change or withdraw your choice at any time in Profile &gt; Ad privacy choices. On iOS, the app checks tracking permission after the UMP step and requests it if still undecided. Without tracking permission, ads may still appear without the IDFA.</li>
   <li><strong>To communicate with you</strong> — send local notifications you have opted into (daily reminders, streak milestones).</li>
   <li><strong>To improve the Service</strong> — analyze aggregate usage to improve features and reliability.</li>
   <li><strong>To comply with law</strong> — meet legal obligations and respond to lawful requests.</li>
-  <li><strong>To publish to TikTok on your request</strong> — only when you explicitly initiate a share or post action.</li>
+  <li><strong>To publish to TikTok</strong> — only Pythia's own videos, to Pythia's own account or to an account whose owner authorized it on our website.</li>
 </ul>
 
 <h2>4. Legal Bases for Processing (GDPR / KVKK)</h2>
 <p>If you are in the European Economic Area, the United Kingdom, or Türkiye, we rely on the following legal bases:</p>
 <ul>
   <li><strong>Performance of a contract</strong> — to provide the core Service you request.</li>
-  <li><strong>Consent</strong> — for optional features (birth profile, push notifications, personalized ads, TikTok sharing). You can withdraw consent at any time.</li>
+  <li><strong>Consent</strong> — for optional features (birth profile, push notifications, personalized ads where Google's consent message applies, tracking on iOS, TikTok authorization on our website) and for sending personal content you submit (dreams, questions, names, birth date, coffee cup photos) to OpenAI to create a reading. Starting with 1.7.7, the app asks for this consent in a separate screen right before the first such reading, not during sign-up. You can withdraw consent at any time in Profile &gt; AI data permission. For ads, use Profile &gt; Ad privacy choices (shown where Google's consent message applies) and, on iOS, Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
   <li><strong>Legitimate interests</strong> — to maintain security, prevent fraud, and improve the Service, balanced against your rights.</li>
   <li><strong>Legal obligation</strong> — to comply with applicable laws (e.g., tax and consumer-protection rules).</li>
 </ul>
@@ -139,12 +144,12 @@
 <table>
   <thead><tr><th>Provider</th><th>Purpose</th><th>Data shared</th><th>Privacy Policy</th></tr></thead>
   <tbody>
-    <tr><td>Google Firebase (Auth, Firestore, Cloud Functions, Analytics, Cloud Messaging)</td><td>Backend, anonymous auth, database, analytics</td><td>UID, app events, crash logs, content you submit for processing</td><td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td></tr>
-    <tr><td>OpenAI (gpt-4o-mini)</td><td>Generate AI interpretations</td><td>Dream text, tarot card names and questions, "Person on My Mind" name/initial and relationship type, coffee cup photos, sun sign, language — sent server-to-server, not retained for training when used via the API</td><td><a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></td></tr>
+    <tr><td>Google Firebase (Auth, Firestore, Cloud Functions, Analytics, Crashlytics)</td><td>Backend, anonymous auth, database, analytics</td><td>UID, app events and AI data permission status, crash logs, approximate location derived from IP (Analytics), birth profile and server-side app records, content you submit for processing</td><td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td></tr>
+    <tr><td>OpenAI (models offered through the OpenAI API)</td><td>Generate AI interpretations</td><td>From 1.7.7, only after your in-app consent — dream text and, for dream analysis, your recent dreams; tarot questions; "Person on My Mind" name/initial, relationship type and question; intention (manifesto) text; coffee cup photos and question; name and date of birth for numerology. Without consent-requiring content: tarot card names, sun sign, language. Sent server-to-server; your account ID and email address are not sent; OpenAI may keep API content for up to 30 days by default for abuse monitoring</td><td><a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></td></tr>
     <tr><td>RevenueCat</td><td>Subscription management</td><td>UID, purchase events, entitlement state</td><td><a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></td></tr>
-    <tr><td>Google AdMob</td><td>Rewarded video ads</td><td>Advertising ID, device info, ad-interaction events</td><td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td></tr>
-    <tr><td>TikTok Business SDK</td><td>Marketing attribution &amp; analytics</td><td>App install / launch events, advertising ID, anonymous device data</td><td><a href="https://www.tiktok.com/legal/page/global/privacy-policy/en" target="_blank">tiktok.com/legal/privacy-policy</a></td></tr>
-    <tr><td>TikTok Content Posting API (optional, only if you connect)</td><td>Publish content to your TikTok account</td><td>OAuth token, video file, caption, hashtags</td><td><a href="https://www.tiktok.com/legal/page/global/privacy-policy/en" target="_blank">tiktok.com/legal/privacy-policy</a></td></tr>
+    <tr><td>Google AdMob (including Google User Messaging Platform)</td><td>Rewarded and interstitial ads for users without a subscription; the ad consent message where it is required</td><td>Advertising ID (iOS: only with tracking permission), approximate location derived from IP, device info, ad-interaction events, your ad consent choice where the consent message applies</td><td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td></tr>
+    <tr><td>TikTok Business SDK — only in older versions (iOS 1.7.6 and earlier, Android 1.7.6 and earlier; removed in 1.7.7)</td><td>Ad attribution</td><td>Install, launch, 2-day retention and (iOS) purchase events; device identifiers (iOS: IDFV, IDFA only with tracking permission; Android: Google Advertising ID); IP address; device information</td><td><a href="https://www.tiktok.com/legal/page/global/privacy-policy/en" target="_blank">tiktok.com/legal/privacy-policy</a></td></tr>
+    <tr><td>TikTok Content Posting API (not an app feature)</td><td>Publishing Pythia's own videos to Pythia's TikTok account, or to an account whose owner authorized it on our website</td><td>OAuth token, video file, caption, hashtags of that account</td><td><a href="https://www.tiktok.com/legal/page/global/privacy-policy/en" target="_blank">tiktok.com/legal/privacy-policy</a></td></tr>
     <tr><td>Apple App Store / Google Play</td><td>App distribution &amp; in-app purchases</td><td>Purchase receipts, anonymized device data</td><td>Apple / Google privacy policies</td></tr>
   </tbody>
 </table>
@@ -154,18 +159,21 @@
 <table>
   <thead><tr><th>Data</th><th>Retention period</th></tr></thead>
   <tbody>
-    <tr><td>Anonymous account &amp; birth profile</td><td>Until you delete the app and request data deletion, or after 24 months of inactivity</td></tr>
-    <tr><td>Dream entries (Firestore + local SQLite)</td><td>Until you delete them in-app or request account deletion</td></tr>
+    <tr><td>Anonymous account &amp; birth profile</td><td>Until you request deletion (section 9)</td></tr>
+    <tr><td>Dream analysis result, welcome text, daily draw, credit and usage counters (Firestore)</td><td>Until you request deletion</td></tr>
+    <tr><td>Horoscope cache linked to your user ID (Firestore)</td><td>7 days</td></tr>
+    <tr><td>Dream entries and readings (local SQLite only)</td><td>On your device until you delete them in-app or uninstall the app</td></tr>
+    <tr><td>Content sent to OpenAI</td><td>The retention periods above apply to Pythia’s records. OpenAI may keep API content for up to 30 days by default for abuse monitoring</td></tr>
     <tr><td>Coffee cup photos</td><td>Not stored by Pythia: processed in memory for the reading, then discarded. The text result stays only on your device until you delete it in-app.</td></tr>
     <tr><td>"Person on My Mind" readings (local SQLite)</td><td>Only on your device, until you delete them in-app or uninstall the app</td></tr>
     <tr><td>Subscription records</td><td>As long as the subscription is active, plus statutory retention for tax/accounting (typically up to 10 years)</td></tr>
-    <tr><td>Crash &amp; analytics logs</td><td>Up to 26 months (Firebase default)</td></tr>
-    <tr><td>TikTok OAuth tokens</td><td>Until you disconnect or revoke access; tokens auto-expire per TikTok policy</td></tr>
+    <tr><td>Crash &amp; analytics logs</td><td>Crashlytics begins deleting crash reports and associated identifiers after 90 days. Analytics user and event data follow the <a href="https://support.google.com/analytics/answer/7667196">retention settings for our Google Analytics property</a>. These settings do not govern standard aggregated reports.</td></tr>
+    <tr><td>TikTok OAuth tokens (website integration only)</td><td>Until you disconnect or revoke access; tokens auto-expire per TikTok policy</td></tr>
   </tbody>
 </table>
 
 <h2>7. International Data Transfers</h2>
-<p>Pythia uses cloud services located in the European Union (Firebase region <code>europe-west1</code>) and providers based in the United States and other regions. When we transfer your data outside your country, we rely on safeguards such as Standard Contractual Clauses or equivalent mechanisms required by applicable law.</p>
+<p>Pythia's Cloud Functions run in the European Union (<code>europe-west1</code>). Other Firebase services and our providers (OpenAI, RevenueCat, Google AdMob) may process data in the United States and other regions. When we transfer your data outside your country, we rely on safeguards such as Standard Contractual Clauses or equivalent mechanisms required by applicable law.</p>
 
 <h2>8. Data Security</h2>
 <ul>
@@ -185,11 +193,11 @@
   <li><strong>Restriction</strong> — limit how we process your data.</li>
   <li><strong>Portability</strong> — receive your data in a machine-readable format.</li>
   <li><strong>Object</strong> — object to processing based on legitimate interests.</li>
-  <li><strong>Withdraw consent</strong> — at any time for processing based on consent.</li>
-  <li><strong>Disconnect TikTok</strong> — revoke our access from your TikTok security settings at any time.</li>
+  <li><strong>Withdraw consent</strong> — at any time for processing based on consent: AI data in Profile &gt; AI data permission; ads in Profile &gt; Ad privacy choices (where shown); tracking on iOS in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+  <li><strong>Disconnect TikTok</strong> — if you authorized Pythia's TikTok integration on our website, revoke it in your TikTok security settings at any time.</li>
   <li><strong>Lodge a complaint</strong> — with your local data-protection authority (e.g., KVKK in Türkiye).</li>
 </ul>
-<p>To exercise these rights, email us at <a href="mailto:berkayberatsonmez@gmail.com">berkayberatsonmez@gmail.com</a>. We will respond within 30 days.</p>
+<p>To exercise these rights, email us at <a href="mailto:contactruyatabiri@gmail.com">contactruyatabiri@gmail.com</a>. We will respond within 30 days.</p>
 
 <h2>10. Children's Privacy</h2>
 <p>Pythia is not directed to children under 13 (or under 16 in jurisdictions where that is the digital-consent age). We do not knowingly collect personal data from children. If you believe a child has provided personal data, please contact us so we can delete it.</p>
@@ -206,12 +214,12 @@
 <h2>14. Contact</h2>
 <p>Questions, complaints, or data requests:</p>
 <ul>
-  <li>Email: <a href="mailto:berkayberatsonmez@gmail.com">berkayberatsonmez@gmail.com</a></li>
+  <li>Email: <a href="mailto:contactruyatabiri@gmail.com">contactruyatabiri@gmail.com</a></li>
   <li>Subject line: "Privacy — Pythia"</li>
 </ul>
 
 <p style="margin-top:48px; padding-top:24px; border-top:1px solid var(--border); color: var(--muted); font-size:13px;">
-This document was last reviewed on November 1, 2026.
+This document was last reviewed on December 21, 2026.
 </p>
 
 </div>
@@ -223,10 +231,10 @@ This document was last reviewed on November 1, 2026.
 
 <header>
   <h1>Gizlilik Politikası</h1>
-  <div class="meta">Pythia — Rüya Tabiri, Tarot ve Burç · Yürürlük: 4 Ekim 2026 · Son güncelleme: 4 Ekim 2026</div>
+  <div class="meta">Pythia — Rüya Tabiri, Tarot ve Burç · Yürürlük: 4 Ekim 2026 · Son güncelleme: 21 Aralık 2026</div>
 </header>
 
-<p>Bu Gizlilik Politikası, <strong>Pythia</strong> mobil uygulaması ve ilgili hizmetler (TikTok ile entegre olan özellikler dahil — birlikte "Hizmet") kullanıldığında bilgilerinizin nasıl toplandığını, kullanıldığını, saklandığını ve paylaşıldığını açıklar. Pythia, Türkiye'de faaliyet gösteren bağımsız geliştirici <strong>Berkay Berat Sönmez</strong> tarafından işletilmektedir.</p>
+<p>Bu Gizlilik Politikası, <strong>Pythia</strong> mobil uygulaması ve ilgili hizmetler (birlikte "Hizmet") kullanıldığında bilgilerinizin nasıl toplandığını, kullanıldığını, saklandığını ve paylaşıldığını açıklar. Pythia, Türkiye'de faaliyet gösteren bağımsız geliştirici <strong>Berkay Berat Sönmez</strong> tarafından işletilmektedir. Aşağıda açıklanan ayrı yapay zekâ izin ekranı ve uygulama içindeki Google reklam gizlilik seçenekleri 1.7.7 sürümüyle gelir. Önceki sürümler, istediğiniz yorum için içeriği ayrı bir yapay zekâ izin ekranı göstermeden gönderebilir.</p>
 
 <p>Hizmeti kullanarak bu politikada açıklanan uygulamaları kabul etmiş sayılırsınız. Kabul etmiyorsanız Hizmet'i kullanmayın.</p>
 
@@ -234,7 +242,7 @@ This document was last reviewed on November 1, 2026.
 <ul>
   <li><strong>Veri sorumlusu:</strong> Berkay Berat Sönmez (bağımsız geliştirici)</li>
   <li><strong>Uygulama kimliği:</strong> com.ruyatabircisi.ai</li>
-  <li><strong>İletişim:</strong> <a href="mailto:berkayberatsonmez@gmail.com">berkayberatsonmez@gmail.com</a></li>
+  <li><strong>İletişim:</strong> <a href="mailto:contactruyatabiri@gmail.com">contactruyatabiri@gmail.com</a></li>
   <li><strong>Faaliyet ülkesi:</strong> Türkiye</li>
 </ul>
 
@@ -246,10 +254,12 @@ This document was last reviewed on November 1, 2026.
   <tbody>
     <tr><td>Doğum profili (opsiyonel)</td><td>Doğum tarihi, doğum saati (opsiyonel), doğum yeri</td><td>Opsiyonel</td></tr>
     <tr><td>Güneş burcu</td><td>Doğum tarihinden otomatik hesaplanır veya elle seçilir</td><td>Opsiyonel</td></tr>
-    <tr><td>Rüya kayıtları</td><td>Yorumlatmak istediğiniz serbest metin rüya açıklamaları</td><td>Rüya özelliği için zorunlu</td></tr>
+    <tr><td>Rüya kayıtları</td><td>Yorumlatmak istediğiniz serbest metin rüya açıklamaları; yorum için gönderilir, yalnızca cihazınızda saklanır</td><td>Rüya özelliği için zorunlu</td></tr>
     <tr><td>Tarot soruları</td><td>Tarot çekimiyle birlikte gönderdiğiniz opsiyonel soru</td><td>Opsiyonel</td></tr>
+    <tr><td>Numeroloji için ad ve doğum tarihi</td><td>Numeroloji yorumu için girdiğiniz ad ve doğum tarihi</td><td>Numeroloji özelliği için zorunlu</td></tr>
+    <tr><td>Niyet (manifesto) metni</td><td>Manifestoya dönüştürülmesi için yazdığınız niyet</td><td>Manifesto özelliği için zorunlu</td></tr>
     <tr><td>"Aklımdaki Kişi" bilgileri</td><td>Bu tarot açılımı için girdiğiniz ad veya baş harf ve ilişki türü (ör. sevgili, eski sevgili, arkadaş)</td><td>Ad/baş harf opsiyonel; ilişki türü bu özellik için zorunlu</td></tr>
-    <tr><td>Kahve fincanı fotoğrafları (yalnız Android)</td><td>Kahve falı için çektiğiniz veya seçtiğiniz Türk kahvesi fincanı ve tabağı fotoğrafları. Yalnızca yorumu üretmek için işlenir; Pythia tarafından sunucularımızda da cihazınızda da saklanmaz. Cihazınızda yalnızca metin sonucu kaydedilir.</td><td>Kahve falı özelliği için zorunlu</td></tr>
+    <tr><td>Kahve fincanı fotoğrafları</td><td>Kahve falı için çektiğiniz veya seçtiğiniz Türk kahvesi fincanı ve tabağı fotoğrafları. Yalnızca yorumu üretmek için işlenir; Pythia tarafından sunucularımızda da cihazınızda da saklanmaz. Cihazınızda yalnızca metin sonucu kaydedilir.</td><td>Kahve falı özelliği için zorunlu</td></tr>
     <tr><td>Puan ve mood seçimleri</td><td>Yorumlara verdiğiniz geri bildirim</td><td>Opsiyonel</td></tr>
   </tbody>
 </table>
@@ -259,15 +269,18 @@ This document was last reviewed on November 1, 2026.
   <thead><tr><th>Kategori</th><th>Örnekler</th><th>Amaç</th></tr></thead>
   <tbody>
     <tr><td>Anonim hesap kimliği</td><td>Firebase Anonymous Auth UID</td><td>E-posta/şifre kayıt gerektirmeden verilerinizi cihazınıza bağlamak</td></tr>
-    <tr><td>Cihaz ve teknik veri</td><td>Cihaz modeli, işletim sistemi, uygulama sürümü, dil, saat dilimi, ülke (kaba), çökme kayıtları</td><td>Uygulama güvenilirliği, analitik, dolandırıcılık önleme</td></tr>
-    <tr><td>Kullanım verisi</td><td>Görüntülenen ekranlar, kullanılan özellikler, reklam izleme, paywall etkileşimleri</td><td>Ürün analitiği</td></tr>
+    <tr><td>Cihaz ve teknik veri</td><td>Cihaz modeli, işletim sistemi, uygulama sürümü, dil, saat dilimi, IP adresinden türetilen yaklaşık konum (Google Analytics for Firebase ve Google AdMob tarafından; GPS değil), çökme kayıtları ve teşhis verileri (hata izi; Firebase Crashlytics toplar, rüya veya kişisel içerik içermez)</td><td>Uygulama güvenilirliği, analitik, dolandırıcılık önleme</td></tr>
+    <tr><td>Kullanım verisi</td><td>Görüntülenen ekranlar, kullanılan özellikler, reklam izleme, paywall etkileşimleri, yapay zekâ veri izni durumu</td><td>Ürün analitiği</td></tr>
     <tr><td>Abonelik durumu</td><td>Aktif yetkilendirmeler, satın alma geçmişi (RevenueCat / Apple / Google üzerinden)</td><td>PRO özelliklerini açmak ve kötüye kullanımı önlemek</td></tr>
-    <tr><td>Reklam tanımlayıcıları</td><td>Google Advertising ID (Android) / IDFA (iOS) — yalnızca izin verirseniz</td><td>Kişiselleştirilmiş reklam ve atıf ölçümü</td></tr>
+    <tr><td>Reklam tanımlayıcıları</td><td>iOS'ta IDFA yalnızca izleme izni verirseniz; Android'de Google Advertising ID (cihaz ayarlarınızdan sıfırlayabilir veya silebilirsiniz)</td><td>Reklam ve reklam ölçümü</td></tr>
+    <tr><td>Sunucudaki uygulama kayıtları</td><td>Kredi, abonelik, reklam ödülü ve kullanım sayaçları; son rüya analizinizin sonucu (rüyalarınız değil, analiz özeti); burcunuza göre karşılama metni ve günlük çekim; burç yorumu önbelleği (7 gün)</td><td>Kredileri ve özellikleri çalıştırmak (Firestore'da saklanır)</td></tr>
   </tbody>
 </table>
 
-<h3>2.3 TikTok Entegrasyonundan Gelen Bilgiler</h3>
-<p>TikTok hesabınızı bağlamayı veya Pythia üzerinden TikTok'a paylaşım yapmayı seçerseniz, yalnızca paylaşım için gerekli kısıtlı bilgiyi alırız:</p>
+<h3>2.3 TikTok</h3>
+<p>Pythia uygulamasında TikTok'a paylaşım özelliği yoktur ve uygulama sizden TikTok hesabı bağlamanızı istemez. Bundan ayrı olarak Pythia, kendi tanıtım videolarını TikTok'un Content Posting API'siyle (doğrudan ya da bir paylaşım servisi üzerinden) Pythia'nın kendi TikTok hesabına yükler; bunun için yalnızca o hesabın verisi kullanılır, uygulama kullanıcılarının verisi kullanılmaz.</p>
+<p><strong>Eski sürümler:</strong> iOS 1.7.6 ve öncesi ile Android 1.7.6 ve öncesi TikTok Business SDK içerir (bkz. 5. bölüm). SDK 1.7.7 sürümünde kaldırıldı; uygulamayı güncellemek onu durdurur.</p>
+<p>Bir TikTok hesap sahibi web sitemizde Pythia'nın TikTok entegrasyonuna izin verirse, yalnızca o hesaba içerik yüklemek için şunları alırız:</p>
 <ul>
   <li><strong>TikTok OAuth erişim token'ı</strong> — adınıza içerik paylaşmak için</li>
   <li><strong>Açık kimlik (Open ID) ve temel profil</strong> (görünen ad, avatar) — kimlik doğrulamayı onaylamak için</li>
@@ -280,18 +293,18 @@ This document was last reviewed on November 1, 2026.
   <li><strong>Hizmeti sunmak için</strong> — rüya, tarot ve burç AI yorumları üretmek; güneş burcuna göre günlük kişisel içerik sağlamak.</li>
   <li><strong>Deneyimi kişiselleştirmek için</strong> — burcunuzu, günün enerjisini ve doğum profili tabanlı tek seferlik AI karşılama metnini göstermek.</li>
   <li><strong>Abonelikleri yönetmek için</strong> — RevenueCat üzerinden yetkilendirmeleri doğrulamak; ücretsiz katman limitlerini uygulamak.</li>
-  <li><strong>Reklam göstermek için</strong> — kredi kazanmayı tercih ettiğinizde günlük limitle ödüllü reklamlar (Google AdMob).</li>
+  <li><strong>Reklam göstermek için</strong> — Google AdMob reklamları: kredi kazanmayı tercih ettiğinizde günlük limitle ödüllü reklamlar ve aboneliği olmayan kullanıcılara geçiş reklamları. 1.7.7 sürümünde uygulama Pythia Pro aboneliğinizin olmadığını doğrular ve yalnızca Google User Messaging Platform (UMP) izin verirse reklam ister. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de seçim gerektiğinde UMP izin mesajını gösterir. Kişiselleştirmeyi reddetseniz de reklam görebilirsiniz. Bu mesajın geçerli olduğu yerlerde seçiminizi istediğiniz zaman Profil &gt; Reklam gizlilik seçenekleri bölümünden değiştirebilir veya geri alabilirsiniz. iOS’ta uygulama UMP adımından sonra takip iznini kontrol eder ve henüz karar vermediyseniz izin ister. İzin vermezseniz IDFA kullanılmadan reklam gösterilebilir.</li>
   <li><strong>Sizinle iletişim kurmak için</strong> — onay verdiğiniz yerel bildirimler (günlük hatırlatmalar, streak başarıları).</li>
   <li><strong>Hizmeti iyileştirmek için</strong> — toplu kullanımı analiz ederek özellik ve güvenilirliği geliştirmek.</li>
   <li><strong>Yasalara uymak için</strong> — yasal yükümlülükleri yerine getirmek ve hukuki taleplere yanıt vermek.</li>
-  <li><strong>İstek üzerine TikTok'a paylaşmak için</strong> — yalnızca siz açıkça paylaşım/post eylemini başlattığınızda.</li>
+  <li><strong>TikTok'a yüklemek için</strong> — yalnızca Pythia'nın kendi videoları; Pythia'nın kendi hesabına ya da sahibi web sitemizde izin veren bir hesaba.</li>
 </ul>
 
 <h2>4. İşleme Hukuki Dayanakları (KVKK / GDPR)</h2>
 <p>Türkiye, AB veya Birleşik Krallık'taysanız aşağıdaki hukuki dayanakları kullanırız:</p>
 <ul>
   <li><strong>Sözleşmenin ifası</strong> — talep ettiğiniz çekirdek hizmeti sunmak (KVKK m.5/2-c).</li>
-  <li><strong>Açık rıza</strong> — opsiyonel özellikler için (doğum profili, push bildirimi, kişisel reklam, TikTok paylaşımı). Rızanızı istediğiniz zaman geri çekebilirsiniz.</li>
+  <li><strong>Açık rıza</strong> — opsiyonel özellikler için (doğum profili, push bildirimi, Google'ın izin mesajının geçerli olduğu yerlerde kişisel reklam, iOS'ta izleme, web sitemizde TikTok izni) ve yorum hazırlamak için girdiğiniz kişisel içeriğin (rüyalar, sorular, adlar, doğum tarihi, kahve fincanı fotoğrafları) OpenAI'ye gönderilmesi için. 1.7.7 sürümünden itibaren uygulama kişisel içeriğinizi ilk kez göndermeden hemen önce ayrı bir ekranda rızanızı ister. Rızanızı istediğiniz zaman Profil &gt; Yapay zekâ veri izni bölümünden geri çekebilirsiniz. Reklam için Profil &gt; Reklam gizlilik seçenekleri (Google'ın izin mesajının geçerli olduğu yerlerde görünür), iOS'ta ayrıca Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip.</li>
   <li><strong>Meşru menfaat</strong> — güvenlik, dolandırıcılık önleme ve hizmet iyileştirmesi için (haklarınız ile dengelenir).</li>
   <li><strong>Yasal yükümlülük</strong> — ilgili mevzuata uyum (vergi ve tüketici hukuku gibi).</li>
 </ul>
@@ -301,12 +314,12 @@ This document was last reviewed on November 1, 2026.
 <table>
   <thead><tr><th>Sağlayıcı</th><th>Amaç</th><th>Paylaşılan veri</th></tr></thead>
   <tbody>
-    <tr><td>Google Firebase</td><td>Backend, anonim auth, veritabanı, analitik, push</td><td>UID, uygulama olayları, çökme kayıtları, işlenmek üzere gönderdiğiniz içerik</td></tr>
-    <tr><td>OpenAI (gpt-4o-mini)</td><td>AI yorum üretimi</td><td>Rüya metni, tarot kart adları ve soruları, "Aklımdaki Kişi" ad/baş harfi ve ilişki türü, kahve fincanı fotoğrafları, güneş burcu, dil — sunucudan sunucuya gönderilir, eğitim için saklanmaz</td></tr>
+    <tr><td>Google Firebase</td><td>Backend, anonim auth, veritabanı, analitik, çökme raporlama (Crashlytics)</td><td>UID, uygulama olayları ve yapay zekâ veri izni durumu, çökme kayıtları, IP'den türetilen yaklaşık konum (Analytics), doğum profili ve sunucudaki uygulama kayıtları, işlenmek üzere gönderdiğiniz içerik</td></tr>
+    <tr><td>OpenAI (OpenAI API üzerinden sunulan modeller)</td><td>AI yorum üretimi</td><td>1.7.7 sürümünden itibaren yalnız uygulama içi açık rızanızdan sonra gönderilen bilgiler — rüya metni ve rüya analizi için son rüyalarınız; tarot soruları; "Aklımdaki Kişi" ad/baş harfi, ilişki türü ve sorusu; niyet (manifesto) metni; kahve fincanı fotoğrafları ve sorusu; numeroloji için ad ve doğum tarihi. Rıza gerektirmeyen: tarot kart adları, güneş burcu, dil. Sunucudan sunucuya gönderilir; hesap kimliğiniz ve e-posta adresiniz gönderilmez; OpenAI, API içeriğini kötüye kullanımı denetlemek için varsayılan olarak en fazla 30 gün saklayabilir</td></tr>
     <tr><td>RevenueCat</td><td>Abonelik yönetimi</td><td>UID, satın alma olayları, yetkilendirme durumu</td></tr>
-    <tr><td>Google AdMob</td><td>Ödüllü video reklamlar</td><td>Reklam ID'si, cihaz bilgisi, reklam etkileşimi</td></tr>
-    <tr><td>TikTok Business SDK</td><td>Pazarlama atıfı &amp; analitik</td><td>Uygulama açılış/kurulum olayları, reklam ID'si, anonim cihaz verisi</td></tr>
-    <tr><td>TikTok Content Posting API (opsiyonel)</td><td>Hesabınıza içerik paylaşmak</td><td>OAuth token, video dosyası, başlık, etiketler</td></tr>
+    <tr><td>Google AdMob (Google User Messaging Platform dahil)</td><td>Aboneliği olmayan kullanıcılara ödüllü ve geçiş reklamları; gerektiği yerlerde reklam izin mesajı</td><td>Reklam ID'si (iOS'ta yalnızca izleme izniyle), IP'den türetilen yaklaşık konum, cihaz bilgisi, reklam etkileşimi, izin mesajının geçerli olduğu yerlerde reklam izni seçiminiz</td></tr>
+    <tr><td>TikTok Business SDK — yalnızca eski sürümlerde (iOS 1.7.6 ve öncesi, Android 1.7.6 ve öncesi; 1.7.7'de kaldırıldı)</td><td>Reklam atfı</td><td>Kurulum, açılış, 2. gün dönüşü ve (iOS) satın alma olayları; cihaz tanımlayıcıları (iOS: IDFV, IDFA yalnızca izleme izniyle; Android: Google Advertising ID); IP adresi; cihaz bilgisi</td></tr>
+    <tr><td>TikTok Content Posting API (uygulama özelliği değildir)</td><td>Pythia'nın kendi videolarını Pythia'nın TikTok hesabına ya da sahibi web sitemizde izin veren bir hesaba yüklemek</td><td>O hesabın OAuth token'ı, video dosyası, başlık, etiketler</td></tr>
     <tr><td>Apple App Store / Google Play</td><td>Uygulama dağıtımı &amp; uygulama içi satın alma</td><td>Satın alma makbuzu, anonim cihaz verisi</td></tr>
   </tbody>
 </table>
@@ -316,18 +329,21 @@ This document was last reviewed on November 1, 2026.
 <table>
   <thead><tr><th>Veri</th><th>Saklama süresi</th></tr></thead>
   <tbody>
-    <tr><td>Anonim hesap ve doğum profili</td><td>Uygulamayı silip silme talebinde bulunana kadar veya 24 ay hareketsizlik sonrası</td></tr>
-    <tr><td>Rüya kayıtları (Firestore + yerel SQLite)</td><td>Uygulamada silene veya hesap silme talebine kadar</td></tr>
+    <tr><td>Anonim hesap ve doğum profili</td><td>Silme talebinize kadar (9. bölüm)</td></tr>
+    <tr><td>Rüya analizi sonucu, karşılama metni, günlük çekim, kredi ve kullanım sayaçları (Firestore)</td><td>Silme talebinize kadar</td></tr>
+    <tr><td>Kullanıcı kimliğine bağlı burç yorumu önbelleği (Firestore)</td><td>7 gün</td></tr>
+    <tr><td>Rüya kayıtları ve okumalar (yalnız yerel SQLite)</td><td>Uygulamada silene ya da uygulamayı kaldırana kadar cihazınızda</td></tr>
+    <tr><td>OpenAI'ye gönderilen içerik</td><td>Pythia kayıtlarına yukarıdaki süreler uygulanır. OpenAI, API içeriğini kötüye kullanımı denetlemek için varsayılan olarak en fazla 30 gün saklayabilir</td></tr>
     <tr><td>Kahve fincanı fotoğrafları</td><td>Pythia tarafından saklanmaz: yorum için bellekte işlenir, ardından atılır. Metin sonucu yalnızca cihazınızda, uygulamada silene kadar kalır.</td></tr>
     <tr><td>"Aklımdaki Kişi" okumaları (yerel SQLite)</td><td>Yalnızca cihazınızda, uygulamada silene veya uygulamayı kaldırana kadar</td></tr>
     <tr><td>Abonelik kayıtları</td><td>Abonelik aktif olduğu sürece + vergi/muhasebe için yasal saklama (genelde 10 yıla kadar)</td></tr>
-    <tr><td>Çökme ve analitik kayıtları</td><td>Firebase varsayılanı: 26 aya kadar</td></tr>
-    <tr><td>TikTok OAuth token'ları</td><td>Bağlantıyı kesene veya erişimi iptal edene kadar; TikTok politikasına göre otomatik süre dolar</td></tr>
+    <tr><td>Çökme ve analitik kayıtları</td><td>Crashlytics, çökme raporlarını ve ilgili tanımlayıcıları 90 gün sonra silmeye başlar. Analitik kullanıcı ve etkinlik verileri için <a href="https://support.google.com/analytics/answer/7667196?hl=tr">Google Analytics mülkümüzün saklama ayarları</a> geçerlidir. Bu ayarlar standart toplu raporları kapsamaz.</td></tr>
+    <tr><td>TikTok OAuth token'ları (yalnız web sitesi entegrasyonu)</td><td>Bağlantıyı kesene veya erişimi iptal edene kadar; TikTok politikasına göre otomatik süre dolar</td></tr>
   </tbody>
 </table>
 
 <h2>7. Uluslararası Veri Aktarımı</h2>
-<p>Pythia, AB'de bulunan bulut hizmetleri (Firebase region <code>europe-west1</code>) ve ABD ile diğer bölgelerdeki sağlayıcıları kullanır. Verinizi ülke dışına aktarırken Standart Sözleşme Hükümleri (SCC) veya yürürlükteki yasanın gerektirdiği eşdeğer önlemlere dayanırız.</p>
+<p>Pythia'nın Cloud Functions hizmeti Avrupa Birliği'nde (<code>europe-west1</code>) çalışır. Diğer Firebase hizmetleri ve sağlayıcılarımız (OpenAI, RevenueCat, Google AdMob) veriyi ABD ve diğer bölgelerde işleyebilir. Verinizi ülke dışına aktarırken Standart Sözleşme Hükümleri (SCC) veya yürürlükteki yasanın gerektirdiği eşdeğer önlemlere dayanırız.</p>
 
 <h2>8. Veri Güvenliği</h2>
 <ul>
@@ -348,11 +364,11 @@ This document was last reviewed on November 1, 2026.
   <li><strong>İşlemeyi sınırlandırma</strong> — işleme faaliyetlerini sınırlama.</li>
   <li><strong>Taşınabilirlik</strong> — verilerinizi makine okunabilir biçimde alma.</li>
   <li><strong>İtiraz</strong> — meşru menfaate dayalı işlemeye itiraz.</li>
-  <li><strong>Rızanızı geri çekme</strong> — açık rızaya dayalı işlemeler için her an.</li>
-  <li><strong>TikTok bağlantısını kesme</strong> — TikTok güvenlik ayarlarından erişimi iptal edebilirsiniz.</li>
+  <li><strong>Rızanızı geri çekme</strong> — açık rızaya dayalı işlemeler için her an: yapay zekâ verisi için Profil &gt; Yapay zekâ veri izni; reklam için Profil &gt; Reklam gizlilik seçenekleri (görünüyorsa); iOS'ta izleme için Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip.</li>
+  <li><strong>TikTok bağlantısını kesme</strong> — web sitemizde Pythia'nın TikTok entegrasyonuna izin verdiyseniz, TikTok güvenlik ayarlarından istediğiniz zaman iptal edebilirsiniz.</li>
   <li><strong>Şikayet</strong> — KVKK Kuruluna başvurma hakkı.</li>
 </ul>
-<p>Haklarınızı kullanmak için <a href="mailto:berkayberatsonmez@gmail.com">berkayberatsonmez@gmail.com</a> adresine yazın. 30 gün içinde dönüş yaparız.</p>
+<p>Haklarınızı kullanmak için <a href="mailto:contactruyatabiri@gmail.com">contactruyatabiri@gmail.com</a> adresine yazın. 30 gün içinde dönüş yaparız.</p>
 
 <h2>10. Çocukların Gizliliği</h2>
 <p>Pythia 13 yaş altı (dijital rıza yaşı 16 olan ülkelerde 16 yaş altı) çocuklara yönelik değildir. Bilerek çocuklardan kişisel veri toplamayız. Bir çocuğun veri sağladığını düşünüyorsanız bize bildirin, sileriz.</p>
@@ -368,12 +384,12 @@ This document was last reviewed on November 1, 2026.
 
 <h2>14. İletişim</h2>
 <ul>
-  <li>E-posta: <a href="mailto:berkayberatsonmez@gmail.com">berkayberatsonmez@gmail.com</a></li>
+  <li>E-posta: <a href="mailto:contactruyatabiri@gmail.com">contactruyatabiri@gmail.com</a></li>
   <li>Konu: "Gizlilik — Pythia"</li>
 </ul>
 
 <p style="margin-top:48px; padding-top:24px; border-top:1px solid var(--border); color: var(--muted); font-size:13px;">
-Bu belge en son 1 Kasım 2026'da gözden geçirildi.
+Bu belge en son 21 Aralık 2026'da gözden geçirildi.
 </p>
 
 </div>

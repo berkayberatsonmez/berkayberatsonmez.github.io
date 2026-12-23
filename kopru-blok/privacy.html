@@ -84,7 +84,7 @@
 
   <header class="top">
     <h1>Köprü Blok — Gizlilik Politikası</h1>
-    <div class="sub">Son güncelleme: 22 Ekim 2026 · <a href="#english">English below</a></div>
+    <div class="sub">Son güncelleme: 24 Aralık 2026 · <a href="#english">English below</a></div>
   </header>
 
   <section class="card" id="turkce">
@@ -96,7 +96,14 @@
       olaylarıdır</strong> ve bunu uygulama içinden kapatabilirsiniz.
     </p>
 
-    <h2>Topladıklarımız</h2>
+    <h2>iPhone sürümü</h2>
+    <p>
+      iPhone sürümünde <strong>ölçüm yoktur</strong>: Firebase bağlı değildir,
+      kullanım olayı gönderilmez ve bu yüzden izin de sorulmaz. Aşağıdaki
+      kullanım olayları yalnız Android sürümü içindir.
+    </p>
+
+    <h2>Topladıklarımız (Android)</h2>
     <p>Yalnız anonim kullanım olayları (Google Firebase Analytics üzerinden):</p>
     <table>
       <thead><tr><th>Olay</th><th>Taşıdığı bilgi</th></tr></thead>
@@ -105,6 +112,9 @@
         <tr><td><code>tutorial_skip</code></td><td>öğreticinin kaçıncı adımında bırakıldığı</td></tr>
         <tr><td><code>game_start</code></td><td>hangi açılış profili</td></tr>
         <tr><td><code>game_end</code></td><td>yerleştirme sayısı, puan, köprü sayısı, en uzun seri, ulaşılan renk sayısı, geri alma kullanıldı mı</td></tr>
+        <tr><td><code>daily_start</code></td><td>günlük turun günü, ilk deneme mi</td></tr>
+        <tr><td><code>daily_end</code></td><td>günlük turun günü, ilk deneme mi, puan, yerleştirme sayısı</td></tr>
+        <tr><td><code>share</code></td><td>paylaşılan günlük turun günü (paylaştığınız metin ya da kişi değil)</td></tr>
         <tr><td><code>bridge</code></td><td>kaç yönde köprü, kaç hücre temizlendi</td></tr>
         <tr><td><code>undo</code></td><td>ödüllü mü serbest mi</td></tr>
         <tr><td><code>badge_unlock</code></td><td>rozet kimliği</td></tr>
@@ -197,7 +207,7 @@
 
   <header class="top" id="english" style="margin-top:32px">
     <h1>Bridge Blocks — Privacy Policy</h1>
-    <div class="sub">Last updated: 22 October 2026</div>
+    <div class="sub">Last updated: 24 December 2026</div>
   </header>
 
   <section class="card">
@@ -210,7 +220,14 @@
       app.
     </p>
 
-    <h2>What we collect</h2>
+    <h2>iPhone version</h2>
+    <p>
+      The iPhone version has <strong>no analytics</strong>: Firebase is not
+      connected, no usage events are sent and no consent is asked for. The
+      usage events below apply to the Android version only.
+    </p>
+
+    <h2>What we collect (Android)</h2>
     <p>Anonymous usage events only, via Google Firebase Analytics:</p>
     <table>
       <thead><tr><th>Event</th><th>What it carries</th></tr></thead>
@@ -219,6 +236,9 @@
         <tr><td><code>tutorial_skip</code></td><td>which tutorial step it was left at</td></tr>
         <tr><td><code>game_start</code></td><td>which starting profile</td></tr>
         <tr><td><code>game_end</code></td><td>placements, score, bridges, longest combo, colours reached, whether undo was used</td></tr>
+        <tr><td><code>daily_start</code></td><td>day of the daily round, whether it is the first attempt</td></tr>
+        <tr><td><code>daily_end</code></td><td>day of the daily round, whether it is the first attempt, score, placements</td></tr>
+        <tr><td><code>share</code></td><td>day of the shared daily round (not the text or the person you share with)</td></tr>
         <tr><td><code>bridge</code></td><td>how many directions, how many cells cleared</td></tr>
         <tr><td><code>undo</code></td><td>rewarded or free</td></tr>
         <tr><td><code>badge_unlock</code></td><td>badge id</td></tr>
